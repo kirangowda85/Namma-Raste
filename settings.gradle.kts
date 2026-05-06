@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "KarunadaKoteGuide"
+rootProject.name = "NammaRasteReporter"
 include(":app")
